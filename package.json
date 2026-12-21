@@ -1,0 +1,34 @@
+{
+  "name": "spectra",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "license": "AGPL-3.0-or-later",
+  "description": "Spectra v2: 面向 AI Agent 与自动化运维的本地优先多环境指纹浏览器平台与引擎",
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "setup": "npm --prefix app install",
+    "start": "npm --prefix app start",
+    "daemon": "node packages/daemon/index.mjs",
+    "cli": "node packages/cli/bin.mjs",
+    "lint": "biome check packages app scripts/hygiene-check.mjs scripts/verify-gate.mjs test/unit test/integration verify/e2e",
+    "lint:all": "biome check packages app scripts test verify",
+    "typecheck:packages": "tsc -p tsconfig.packages.json",
+    "typecheck:app": "npm --prefix app run typecheck",
+    "hygiene": "node scripts/hygiene-check.mjs",
+    "test": "node --test test/unit/*.test.mjs test/integration/*.test.mjs",
+    "e2e:bench": "node verify/e2e/benchmark.mjs",
+    "e2e:sync": "node verify/e2e/window-sync.e2e.mjs",
+    "e2e:antidetect": "node verify/e2e/anti-detect.e2e.mjs",
+    "e2e:desktop": "node verify/e2e/desktop.e2e.mjs",
+    "verify:gate": "node scripts/verify-gate.mjs --phase 5 --strict",
+    "verify:full": "node scripts/verify-gate.mjs --phase 5 --strict --e2e"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.6.11",
+    "@types/node": "^26.6.12",
+    "typescript": "^5.8.3"
+  }
+}

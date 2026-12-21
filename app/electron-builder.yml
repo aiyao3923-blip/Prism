@@ -1,0 +1,47 @@
+appId: org.spectra.browser
+productName: Spectra
+copyright: Copyright © 2026 Spectra Contributors (AGPL-3.0-or-later)
+asar: true
+afterPack: scripts/after-pack.mjs
+directories:
+  output: ../dist
+files:
+  - package.json
+  - dist/main/**
+  - dist/preload/**
+  - dist/renderer/**
+  - "!**/node_modules/**"
+  - "!**/*.test.*"
+  - "!**/*.spec.*"
+  - "!**/verify/**"
+  - "!**/g/**"
+  - "!**/d/**"
+extraResources:
+  - from: ../packages
+    to: app-core/packages
+    filter:
+      - "**/*"
+      - "!**/*.test.*"
+  - from: ../skills
+    to: app-core/skills
+win:
+  target:
+    - target: nsis
+      arch:
+        - x64
+    - target: zip
+      arch:
+        - x64
+nsis:
+  oneClick: false
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+mac:
+  target:
+    - dmg
+    - zip
+linux:
+  target:
+    - AppImage
+    - deb

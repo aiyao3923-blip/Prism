@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "capturedAt": "2026-12-19T13:46:19.094Z",
+  "externalFactsSnapshotDate": "2026-12-19",
+  "repositoryCommit": "f533201",
+  "runtime": {
+    "node": "v24.16.0",
+    "platform": "win32",
+    "arch": "x64",
+    "sqliteVersion": "3.53.0"
+  },
+  "lockedExternalVersionsSnapshot": {
+    "mcpSpecLatest": "2026-07-28",
+    "mcpSpecPrevious": "2025-11-25",
+    "electronStable": "45.8.2",
+    "electronSupportedMajors": [
+      43,
+      44,
+      45
+    ],
+    "nodeSqliteMinUnflagged": "22.13.0",
+    "fingerprintChromiumLatest": "150.0.7871.186"
+  },
+  "mcpBaseline": {
+    "toolCount": 58,
+    "sourceBytes": 84579,
+    "toolsJsonBytes": 57037,
+    "toolsListEnvelopeBytes": 57081,
+    "initializeResultBytes": 837,
+    "combinedContextBytes": 57918,
+    "approxTokens4CharsPerToken": 14480
+  },
+  "pageDriverBaseline": {
+    "actionRoutesCount": 45,
+    "uniqueTargetMethodsCount": 44,
+    "brokerPageMethodsCount": 43,
+    "realMethodsCount": 31,
+    "missingActionsCount": 13,
+    "missingActions": [
+      "mcp.pages.dialog",
+      "mcp.pages.fullScreenshot",
+      "mcp.pages.waitDownload",
+      "mcp.network.list",
+      "mcp.network.get",
+      "mcp.network.harStart",
+      "mcp.network.harStop",
+      "mcp.network.offline",
+      "mcp.pages.clickAndWait",
+      "mcp.pages.setChecked",
+      "mcp.pages.setInputFiles",
+      "mcp.pages.clickAndHold",
+      "mcp.pages.drag"
+    ]
+  },
+  "coverageBaseline": {
+    "scope": "packages/**/*.mjs (note: d/ estimated 1.93% including app/)",
+    "denominatorFileCount": 36,
+    "loadedFileCount": 4,
+    "unloadedFileCount": 32,
+    "totalExecutableLines": 5959,
+    "coveredExecutableLines": 107,
+    "fullDenominatorLineCoveragePct": 1.8
+  },
+  "reproducedV1Defects": {
+    "schemaRequiredIgnored": true,
+    "waitForUrlRefinementCrash": "TypeError: path.reduce is not a function"
+  }
+}

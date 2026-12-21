@@ -1,0 +1,67 @@
+name: Spectra v2 CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  # Layer 1: 静态分析、类型检查、卫生门禁与预算检查
+  static-and-budget:
+    name: L1 Static, Hygiene & Budgets
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: npm ci
+      - run: npm --prefix app ci
+      - run: npm --prefix app run build
+      - run: npm run lint:all
+      - run: npm run typecheck:packages
+      - run: npm run typecheck:app
+      - run: npm run hygiene
+      - run: node scripts/measure-token-budget.mjs --mode v2 --max-bytes 19800
+
+  # Layer 2: 跨平台核心包反作弊覆盖率 + L1/L2 集成测试（Tier 1 Windows + Tier 2 Linux/macOS）
+  core-matrix:
+    name: L2 Core Matrix (${{ matrix.os }} / Node ${{ matrix.node }})
+    needs: static-and-budget
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [windows-latest, ubuntu-latest, macos-latest]
+        node: ['24']
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ matrix.node }}
+      - run: npm --prefix app ci
+      - run: npm --prefix app run build
+      - run: node scripts/measure-coverage.mjs --include packages --tests test/unit --require-all-loaded --min-pct 80
+      - run: node --test --test-timeout=90000 test/integration/phase1-daemon-security.test.mjs test/integration/phase2-proxy-stealth-live.test.mjs test/integration/phase3-mcp-concurrency-live.test.mjs test/integration/r3-real-daemon-mcp-e2e.test.mjs
+        env:
+          SPECTRA_REQUIRE_CHROME: '1'
+      - run: node verify/e2e/benchmark.mjs
+
+  # Layer 3: Windows Tier 1 Electron 45.8.2 打包、Fuses 熔断与实机 E2E 验证
+  windows-desktop-e2e:
+    name: L3 Windows Tier 1 Packaging, Fuses & Live E2E
+    needs: static-and-budget
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: npm ci
+      - run: npm --prefix app ci
+      - run: npm --prefix app run pack:dir
+      - run: node scripts/verify-gate.mjs --phase 5 --strict --e2e

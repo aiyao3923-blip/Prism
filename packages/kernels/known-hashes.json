@@ -1,0 +1,179 @@
+{
+  "schemaVersion": 1,
+  "snapshotDate": "2026-12-19",
+  "digestSource": "github_release_api_verified",
+  "license": "BSD-3-Clause",
+  "upstream": "adryfish/fingerprint-chromium",
+  "upstreamUrl": "https://github.com/adryfish/fingerprint-chromium",
+  "notice": "Fingerprint Chromium is derived from Chromium under the BSD-3-Clause license. Retain upstream LICENSE and third-party copyright notices when redistributing. Digests are verified from GitHub Releases API asset.digest; 144 and 150 have no upstream macOS asset while 148 provides a single macos.dmg.",
+  "releases": {
+    "144": {
+      "majorVersion": 144,
+      "version": "144.0.7559.132",
+      "tag": "144.0.7559.132",
+      "publishedAt": "2026-02-27T09:02:24Z",
+      "releaseUrl": "https://github.com/adryfish/fingerprint-chromium/releases/tag/144.0.7559.132",
+      "channel": "stable",
+      "kind": "fingerprint",
+      "notes": "Upstream release 144.0.7559.132 provides Windows (portable zip + installer exe) and Linux (tar.xz + AppImage) assets only; no macOS asset is published upstream.",
+      "assets": {
+        "win32-x64": {
+          "fileName": "ungoogled-chromium_144.0.7559.132-1.1_windows_x64.zip",
+          "url": "https://github.com/adryfish/fingerprint-chromium/releases/download/144.0.7559.132/ungoogled-chromium_144.0.7559.132-1.1_windows_x64.zip",
+          "size": 176796270,
+          "sizeBytes": 176796270,
+          "sha256": "ab409667ca7ec3d67a060f1ffea8bd3a450b71ed54d17b361024986e7edd0996",
+          "digestSource": "github_release_api_verified"
+        },
+        "linux-x64": {
+          "fileName": "ungoogled-chromium-144.0.7559.132-1-x86_64_linux.tar.xz",
+          "url": "https://github.com/adryfish/fingerprint-chromium/releases/download/144.0.7559.132/ungoogled-chromium-144.0.7559.132-1-x86_64_linux.tar.xz",
+          "size": 133493680,
+          "sizeBytes": 133493680,
+          "sha256": "bb4c44840bae7e881f6258ed5b33f972f284384d898b6289e1f0c0bf47555ede",
+          "digestSource": "github_release_api_verified"
+        }
+      },
+      "alternateAssets": {
+        "win32-x64-installer": {
+          "fileName": "ungoogled-chromium_144.0.7559.132-1.1_installer_x64.exe",
+          "url": "https://github.com/adryfish/fingerprint-chromium/releases/download/144.0.7559.132/ungoogled-chromium_144.0.7559.132-1.1_installer_x64.exe",
+          "size": 111739392,
+          "sizeBytes": 111739392,
+          "sha256": "9727b3f3de06b6b878b55ecb12a8b9758b4e89001e4ab8482bc119f1a557593b",
+          "digestSource": "github_release_api_verified"
+        },
+        "linux-x64-appimage": {
+          "fileName": "ungoogled-chromium-144.0.7559.132-1-x86_64.AppImage",
+          "url": "https://github.com/adryfish/fingerprint-chromium/releases/download/144.0.7559.132/ungoogled-chromium-144.0.7559.132-1-x86_64.AppImage",
+          "size": 178612728,
+          "sizeBytes": 178612728,
+          "sha256": "79bad4c8eda407ebfd8ae7d7ce62034c06d118b1db9640ef82e42f63d2ae6d2e",
+          "digestSource": "github_release_api_verified"
+        }
+      }
+    },
+    "148": {
+      "majorVersion": 148,
+      "version": "148.0.7778.215",
+      "tag": "148.0.7778.215",
+      "publishedAt": "2026-06-21T04:34:00Z",
+      "releaseUrl": "https://github.com/adryfish/fingerprint-chromium/releases/tag/148.0.7778.215",
+      "channel": "stable",
+      "kind": "fingerprint",
+      "notes": "Upstream release 148.0.7778.215 provides Windows (portable zip + installer exe), Linux (tar.xz + AppImage), and a single macOS asset (macos.dmg).",
+      "assets": {
+        "win32-x64": {
+          "fileName": "ungoogled-chromium_148.0.7778.215-1.1_windows_x64.zip",
+          "url": "https://github.com/adryfish/fingerprint-chromium/releases/download/148.0.7778.215/ungoogled-chromium_148.0.7778.215-1.1_windows_x64.zip",
+          "size": 189767686,
+          "sizeBytes": 189767686,
+          "sha256": "9ef3f471b7a6641b4224532522b29141ce3746e27d55788d88e2fd951f362579",
+          "digestSource": "github_release_api_verified"
+        },
+        "linux-x64": {
+          "fileName": "ungoogled-chromium-148.0.7778.215-1-x86_64_linux.tar.xz",
+          "url": "https://github.com/adryfish/fingerprint-chromium/releases/download/148.0.7778.215/ungoogled-chromium-148.0.7778.215-1-x86_64_linux.tar.xz",
+          "size": 141269020,
+          "sizeBytes": 141269020,
+          "sha256": "70d239830332e5820aa34dfcb284161cac0429eee25da642830afe04bda717f4",
+          "digestSource": "github_release_api_verified"
+        },
+        "darwin-universal": {
+          "fileName": "ungoogled-chromium_148.0.7778.215-1.1_macos.dmg",
+          "url": "https://github.com/adryfish/fingerprint-chromium/releases/download/148.0.7778.215/ungoogled-chromium_148.0.7778.215-1.1_macos.dmg",
+          "size": 140187500,
+          "sizeBytes": 140187500,
+          "sha256": "b72f091e2e1a7583eed389c4b8e3534ed355e568af8c8bbf8fc30a25e23ca679",
+          "digestSource": "github_release_api_verified",
+          "universalMacos": true,
+          "note": "Upstream publishes a single architecture-unqualified macos.dmg asset; mapped under darwin-universal as well as darwin-arm64 and darwin-x64 for compatibility."
+        },
+        "darwin-arm64": {
+          "fileName": "ungoogled-chromium_148.0.7778.215-1.1_macos.dmg",
+          "url": "https://github.com/adryfish/fingerprint-chromium/releases/download/148.0.7778.215/ungoogled-chromium_148.0.7778.215-1.1_macos.dmg",
+          "size": 140187500,
+          "sizeBytes": 140187500,
+          "sha256": "b72f091e2e1a7583eed389c4b8e3534ed355e568af8c8bbf8fc30a25e23ca679",
+          "digestSource": "github_release_api_verified",
+          "universalMacos": true,
+          "note": "Upstream publishes a single architecture-unqualified macos.dmg asset; mapped under darwin-universal as well as darwin-arm64 and darwin-x64 for compatibility."
+        },
+        "darwin-x64": {
+          "fileName": "ungoogled-chromium_148.0.7778.215-1.1_macos.dmg",
+          "url": "https://github.com/adryfish/fingerprint-chromium/releases/download/148.0.7778.215/ungoogled-chromium_148.0.7778.215-1.1_macos.dmg",
+          "size": 140187500,
+          "sizeBytes": 140187500,
+          "sha256": "b72f091e2e1a7583eed389c4b8e3534ed355e568af8c8bbf8fc30a25e23ca679",
+          "digestSource": "github_release_api_verified",
+          "universalMacos": true,
+          "note": "Upstream publishes a single architecture-unqualified macos.dmg asset; mapped under darwin-universal as well as darwin-arm64 and darwin-x64 for compatibility."
+        }
+      },
+      "alternateAssets": {
+        "win32-x64-installer": {
+          "fileName": "ungoogled-chromium_148.0.7778.215-1.1_installer_x64.exe",
+          "url": "https://github.com/adryfish/fingerprint-chromium/releases/download/148.0.7778.215/ungoogled-chromium_148.0.7778.215-1.1_installer_x64.exe",
+          "size": 119831040,
+          "sizeBytes": 119831040,
+          "sha256": "1604e008130fbc2f6d10b9292fda5ff0a12f97dc9d27fef75312decd2df1cde2",
+          "digestSource": "github_release_api_verified"
+        },
+        "linux-x64-appimage": {
+          "fileName": "ungoogled-chromium-148.0.7778.215-1-x86_64.AppImage",
+          "url": "https://github.com/adryfish/fingerprint-chromium/releases/download/148.0.7778.215/ungoogled-chromium-148.0.7778.215-1-x86_64.AppImage",
+          "size": 188811768,
+          "sizeBytes": 188811768,
+          "sha256": "a5fa5e6c05cb7fa3617ec2ca642ad3cc6e586ac5249cc29edb0a602d695685f0",
+          "digestSource": "github_release_api_verified"
+        }
+      }
+    },
+    "150": {
+      "majorVersion": 150,
+      "version": "150.0.7871.186",
+      "tag": "150.0.7871.186",
+      "publishedAt": "2026-10-02T14:02:29Z",
+      "releaseUrl": "https://github.com/adryfish/fingerprint-chromium/releases/tag/150.0.7871.186",
+      "channel": "stable",
+      "kind": "fingerprint",
+      "notes": "Upstream release 150.0.7871.186 provides Windows (portable zip + installer exe) and Linux (tar.xz + AppImage) assets only; no macOS asset is published upstream.",
+      "assets": {
+        "win32-x64": {
+          "fileName": "ungoogled-chromium_150.0.7871.186-1.1_windows_x64.zip",
+          "url": "https://github.com/adryfish/fingerprint-chromium/releases/download/150.0.7871.186/ungoogled-chromium_150.0.7871.186-1.1_windows_x64.zip",
+          "size": 193743241,
+          "sizeBytes": 193743241,
+          "sha256": "4d549c326e51ebbabf562fd365eb5380d9d4a81200da2c60f075c688d9a77e03",
+          "digestSource": "github_release_api_verified"
+        },
+        "linux-x64": {
+          "fileName": "ungoogled-chromium-150.0.7871.186-1-x86_64_linux.tar.xz",
+          "url": "https://github.com/adryfish/fingerprint-chromium/releases/download/150.0.7871.186/ungoogled-chromium-150.0.7871.186-1-x86_64_linux.tar.xz",
+          "size": 145806232,
+          "sizeBytes": 145806232,
+          "sha256": "48eff860053efd9ad498d51370f0a1f59f983df39c02a72ad2a8682cdead4055",
+          "digestSource": "github_release_api_verified"
+        }
+      },
+      "alternateAssets": {
+        "win32-x64-installer": {
+          "fileName": "ungoogled-chromium_150.0.7871.186-1.1_installer_x64.exe",
+          "url": "https://github.com/adryfish/fingerprint-chromium/releases/download/150.0.7871.186/ungoogled-chromium_150.0.7871.186-1.1_installer_x64.exe",
+          "size": 122627584,
+          "sizeBytes": 122627584,
+          "sha256": "91f998755946823f400af3f84be4ec50a325f668f5994cd686e56532d9c65fac",
+          "digestSource": "github_release_api_verified"
+        },
+        "linux-x64-appimage": {
+          "fileName": "ungoogled-chromium-150.0.7871.186-1-x86_64.AppImage",
+          "url": "https://github.com/adryfish/fingerprint-chromium/releases/download/150.0.7871.186/ungoogled-chromium-150.0.7871.186-1-x86_64.AppImage",
+          "size": 194623992,
+          "sizeBytes": 194623992,
+          "sha256": "ce42439eb6b385e50d28e3cec25ba5b50acb9fd322d9e9cbe6ec14e116cdb2bf",
+          "digestSource": "github_release_api_verified"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,43 @@
+# 依赖与本地安装
+node_modules/
+app/node_modules/
+app/electron.zip
+npm-debug.log*
+
+# 从 Prism 安装目录提取的制品与派生物（不随仓库分发）
+_re_work/
+_rea/
+
+# 差分验证的 oracle：由本地 Prism 制品生成，不入库
+verify/oracle/agent-oracle.cjs
+verify/oracle/scheduler-oracle.mjs
+verify/oracle/window-sync-oracle.mjs
+verify/oracle/mcp-permissions-oracle.mjs
+verify/oracle/fingerprint-oracle.mjs
+verify/oracle/*.exe
+verify/live/*.exe
+verify/live/*.pdb
+verify/live/*.obj
+
+# 本地审计与重构工作档案（不随仓库分发）
+d/
+g/
+
+# 运行产物
+verify/results/
+*.log
+tmp/
+
+# 原始抓取（可由 scripts/regenerate-tools.mjs 重新生成）
+verify/oracle/agent-tools-list.json
+verify/oracle/unused-connection.json
+
+# 系统与编辑器杂物
+Thumbs.db
+.DS_Store
+*.swp
+.idea/
+
+# 本地发布产物
+dist/
+*.asar
